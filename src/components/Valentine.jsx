@@ -2,24 +2,62 @@ import { useEffect, useRef, useState } from "react";
 import confetti from "canvas-confetti";
 
 const noMessages = [
-    "¿Ah? Vampiro 👀 ¿Ya le diste al \"No\"? Eso es ilegal",
-    "¡Guau! ¡Qué decisión tan atrevida! ¡Muy atrevida!",
-    "¿Estás *seguro*? Porque mi corazón no me convence y mi violín imaginario acaba de empezar a tocar música triste 🎻",
-    "Isaaaa.🌊.. ese botón empieza a parecer sospechoso 😏",
-    "Vale, pero imagina decirle que no a *esta cara* 🥺",
-    "Vampiro, esto se está poniendo awkward. . Solo di que sí de una vez... ¡Hasta mi futuro ficticio te está juzgando!",
-    "En este punto, el botón del \"Sí\" me está poniendo colorado por tener esos ojos tan bonitos y el botón del \"No\" es solo decoración 😂",
-    "De acuerdo. Última oportunidad... di que sí 💖 y recibe cumplidos ilimitados, bromas suaves y una admiradora de por vida de esa preciosa sonrisa 💘"
+    
+"Wait… did you just hit Yes? 😳 Okay wow… my undead heart just did a happy dance.",
+
+"Well well… that was a bold and very correct decision 😌✨.",
+
+"Are you sure you meant to make me this happy? Because my imaginary violin just switched to a love song 🎻💘.",
+
+"Amorrrt Yes button is looking dangerously perfect right now 😏.",
+
+"Okay… but saying yes to this face? Legendary move 🥺💖.",
+
+"Amorr  was smooth. Even my fictional future self just nodded in approval.",
+
+"Now the ‘Yes’ button is glowing because of that beautiful smile… and honestly, my heart too 😄.",
+
+"Final verdict received… a big sweet YES 💖 unlocked unlimited compliments, gentle teasing, and a forever fan of that precious smile 💘."
 ];
 
 function generateValentineMessage(name = "You") {
     const openers = [
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí.",
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí..",
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí.."
+       `Mi Amor
+
+Happy 5th Valentine’s Day to us ❤️
+Can you believe it’s already five? And still, every single time feels new… like falling in love with you all over again.
+
+You make me feel loved in ways I never knew I needed. I feel so happy, so safe, and honestly so lucky to be with you. Even when I start silly fights or act stubborn sometimes… thank you for staying, for understanding me, and for loving me through everything.
+
+With you, love never feels old. It feels fresh, warm, and real every single day. And I just want you to know… I choose you, again and again, in this life.
+
+Te amo mucho ❤️🌊
+Forever yours.`,
+        `Mi Amor
+
+Happy 5th Valentine’s Day to us ❤️
+Can you believe it’s already five? And still, every single time feels new… like falling in love with you all over again.
+
+You make me feel loved in ways I never knew I needed. I feel so happy, so safe, and honestly so lucky to be with you. Even when I start silly fights or act stubborn sometimes… thank you for staying, for understanding me, and for loving me through everything.
+
+With you, love never feels old. It feels fresh, warm, and real every single day. And I just want you to know… I choose you, again and again, in this life.
+
+Te amo mucho ❤️🌊
+Forever yours.`,
+        `Mi Amor
+
+Happy 5th Valentine’s Day to us ❤️
+Can you believe it’s already five? And still, every single time feels new… like falling in love with you all over again.
+
+You make me feel loved in ways I never knew I needed. I feel so happy, so safe, and honestly so lucky to be with you. Even when I start silly fights or act stubborn sometimes… thank you for staying, for understanding me, and for loving me through everything.
+
+With you, love never feels old. It feels fresh, warm, and real every single day. And I just want you to know… I choose you, again and again, in this life.
+
+Te amo mucho ❤️🌊
+Forever yours.`
     ];
     const middles = [
-        `Every moment with ${name} feels warmer and more real.`,
+        `Every moment with feels warmer and more real.`,
         `You make ordinary days unforgettable.`,
         `Being around you feels like home.`
     ];
@@ -138,7 +176,7 @@ export default function Valentine() {
 
                     {step === "intro" && (
                         <div className="animate-pop">
-                            <h1 className="text-4xl font-extrabold mb-6">Hey Isaa 🌊</h1>
+                            <h1 className="text-4xl font-extrabold mb-6">Hey Amorrr </h1>
                             <p className="mb-8 opacity-80">Big question loading…  por favor lávate la cara y activa tu lindo modo completamente despierto.  😄✨</p>
                             <button
                                 onClick={() => setStep("question")}
@@ -152,7 +190,7 @@ export default function Valentine() {
                     {step === "question" && (
                         <>
                             <h1 className="text-2xl font-extrabold mb-8">
-                                Isaa... 🌊 Tu voz me llena el corazón de dulces caries... y tus ojos me roban por completo. Así que... ¿quieres ser mi Valentín? ✨? 💖  
+                               Oii Avril........ .You spend your days healing hearts with paws… so would you take a chance on mine and be my forever Valentine?” 🐾💖✨? 💖  
                             </h1>
                             {noStage > 0 && (
                                 <p className="uppercase tracking-widest text-xs text-gray-400 mb-2">
@@ -203,7 +241,7 @@ export default function Valentine() {
                                             hover:bg-pink-600 text-white px-8 py-4 rounded-full
                                             font-bold shadow-lg transition animate-glow"
                                 >
-                                    Yes 💘
+                                    NO💘
                                 </button>
 
 
@@ -230,7 +268,7 @@ export default function Valentine() {
                                     ${noStage > 6 ? "scale-75 blur-[1px]" : ""}
                                     bg-gray-200`}
                                 >
-                                    No 😐
+                                    Yes 💖
                                 </button>
 
                             </section>
